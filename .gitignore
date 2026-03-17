@@ -1,0 +1,28 @@
+# System/OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# User Uploaded Content
+/uploads/*
+!/uploads/.gitkeep
+
+# Temporary/Log/Generated Files
+output.txt
+hashes.json
+admin_hash.txt
+staff_hash.txt
+*.log
+
+# Legacy Backups
+/legacy_backup/
+
+# Database Configuration 
+# Uncomment the line below if `db.php` contains real production passwords
+# /includes/db.php
